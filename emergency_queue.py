@@ -1,10 +1,23 @@
 class Patient:
-    pass # Delete this line and implement the Patient class
+  p1 = Patient("Riley", 2)
+print(p1.name)       # Riley
+print(p1.urgency)    # 2
 
 
 
 class MinHeap:
-    pass # Delete this line and implement the MinHeap class
+   heap = MinHeap()
+heap.insert(Patient("Jordan", 3))
+heap.insert(Patient("Taylor", 1))
+heap.insert(Patient("Avery", 5))
+heap.print_heap()
+'''
+Current Queue:
+- Taylor (1)
+- Jordan (3)
+- Avery (5)
+next_up = heap.peek()
+print(next_up.name, next_up.urgency) # Taylor, 1 
 
 
 
